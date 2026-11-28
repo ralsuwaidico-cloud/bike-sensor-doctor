@@ -1,0 +1,29 @@
+FAST focused Lab check — selected: LabFastOnboarding/testAthleticRosterIsMultiSport LabFastOnboarding/testEquipmentEnvironments LabFastOnboarding/testBuildYourWeek
+DEVICE: iPhone 15 Pro
+BUILD MODE: kept build from 0f5ea21b · files changed since then: 0
+TIME setup: 10s
+  timing: CompileAssetCatalogVariant (1 task) | 57.334 seconds
+  timing: SwiftDriver (16 tasks) | 17.257 seconds
+  timing: Ld (18 tasks) | 6.445 seconds
+  timing: SwiftEmitModule (2 tasks) | 5.153 seconds
+  timing: SwiftCompile (2 tasks) | 2.964 seconds
+  timing: ExtractAppIntentsMetadata (16 tasks) | 1.950 seconds
+  timing: CopySwiftLibs (2 tasks) | 1.001 seconds
+  timing: Copy (13 tasks) | 0.443 seconds
+  stages: packages at 139s · packages prepared at 196s · dependency graph at 196s · inputs at 197s · build description at 197s · first Swift step at 206s · first link at 208s · asset catalogue at 213s · finished at 275s
+  compiled in this run: 5 Swift compile step(s)
+RESULT build (app + screen checks, once): ok
+TIME build: 276s
+  ok   app identity is the Lab's own
+  ok   no production keys, Bluetooth, location or background modes in the built app
+TIME waiting for the simulator after the build: 14s
+	 Executed 3 tests, with 0 failures (0 unexpected) in 705.198 (705.203) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 705.198 (705.204) seconds
+	 Executed 3 tests, with 0 failures (0 unexpected) in 705.198 (705.206) seconds
+Test Case '-[CycliftLabUITests.LabFastOnboarding testAthleticRosterIsMultiSport]' passed (258.906 seconds).
+Test Case '-[CycliftLabUITests.LabFastOnboarding testBuildYourWeek]' passed (229.206 seconds).
+Test Case '-[CycliftLabUITests.LabFastOnboarding testEquipmentEnvironments]' passed (217.086 seconds).
+RESULT selected screen checks: ok
+TIME tests: 797s
+TIME total on the Mac: 1099s
+commit 178967e7bd6acff6f9113445c3dacac3b52c1192  branch ios/lab
