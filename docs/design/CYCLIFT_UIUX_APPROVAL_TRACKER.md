@@ -1,6 +1,6 @@
 # Cyclift — UI/UX approval tracker and application screen inventory
 
-Updated: 28 Nov 2026, 20:45 (Dubai) · Audit requested by the owner 28 Nov 2026, 11:49 · Level 2 (tracker)
+Updated: 28 Nov 2026, 23:45 (Dubai) · Audit requested by the owner 28 Nov 2026, 11:49 · Level 2 (tracker)
 
 ## How to read this
 
@@ -14,18 +14,19 @@ Updated: 28 Nov 2026, 20:45 (Dubai) · Audit requested by the owner 28 Nov 2026,
 
 | Area | Approved | Identified | Complete | Approved and locked | Approved with minor refinements | Direction approved | Awaiting approval | Under review | Designed but not reviewed | Not designed |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Home and its associated screens | 19 | 32 | 59% | 18 | 1 | 0 | 0 | 1 | 9 | 3 |
-| Onboarding | 8 | 10 | 80% | 6 | 2 | 0 | 2 | 0 | 0 | 0 |
+| Home and its associated screens | 20 | 32 | 62% | 19 | 1 | 0 | 2 | 1 | 6 | 3 |
+| Onboarding | 10 | 10 | 100% | 7 | 3 | 0 | 0 | 0 | 0 | 0 |
 | Plan | 0 | 8 | 0% | 0 | 0 | 5 | 0 | 0 | 3 | 0 |
-| Progress | 0 | 12 | 0% | 0 | 0 | 2 | 0 | 0 | 10 | 0 |
-| Training Hub | 0 | 8 | 0% | 0 | 0 | 8 | 0 | 0 | 0 | 0 |
+| Progress | 2 | 12 | 17% | 1 | 1 | 0 | 0 | 0 | 10 | 0 |
+| Training Hub | 8 | 8 | 100% | 7 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Profile and settings | 0 | 10 | 0% | 0 | 0 | 8 | 0 | 0 | 2 | 0 |
-| Overall application UI/UX (inventoried screens) | 27 | 80 | 34% | 24 | 3 | 23 | 2 | 1 | 24 | 3 |
+| Overall application UI/UX (inventoried screens) | 40 | 80 | 50% | 34 | 6 | 13 | 2 | 1 | 21 | 3 |
 
 Two judgements behind these figures:
 
-- Area-level approvals given on 12–15 Nov, before the screen-by-screen workflow began (Training Hub v1.4 design baseline, Plan Direction B, Progress compact hero, Profile six-section architecture), are recorded here as 'Direction approved': no screen in those areas has been individually approved and locked, and several built screens differ from their sheets. Training Hub v1.4 stays the accepted direction; its screens are approved only in their own review package (owner, 28 Nov 12:38).
-- Navigation v1.2 rev 1.1 was approved on 15 Nov and kept unchanged by the Home lock, so it is counted as approved; the final Train emblem choice is still open.
+- Corrected on 28 Nov 2026, 23:00 by the owner’s instruction: an approved design stays approved when it is not yet built, when its build differs, when verification is pending, or when no separate lock entry was written. Earlier versions of this tracker wrongly showed Training Hub v1.4 (14 Nov), the Progress compact hero and Evolution Track (13 Nov), the Athletic Roster baseline (20 Nov) and Build Your Week (22 Nov) as not approved.
+- The Locked column says ‘Baseline approved’ where the owner approved a design baseline and no separate lock entry exists. Differences between a build and its approved design are listed as implementation differences, not as open design questions.
+- Plan (Direction B, the accepted foundation) and Profile (six-section architecture approved) stay ‘Direction approved’: their remaining work is a final visual decision on the existing designs, not a restart.
 
 ## Owner's decisions on this audit (28 Nov 2026, 12:38)
 
@@ -35,13 +36,17 @@ Two judgements behind these figures:
 - Image compression in the Approved Screens Report PDF is authorised; originals are preserved.
 - Previously unidentified screens are recorded here as they are found.
 
+## Review procedure (owner, 28 Nov 2026, 23:00)
+
+Approved screen with no changes: skip. Approved screen with implementation differences: review the differences only. Existing design awaiting a decision: present the best existing version. Minor wording change: present the wording only. Completely unfinished screen: full design review. Missing functionality: functional backlog. Missing simulator evidence: verification, unless needed to settle a specific UI/UX question.
+
 ## Review packages, in the owner's order
 
 | # | Package | State |
 |---|---|---|
 | 1 | Recovery Dashboard (APP-04) and Sleep & Wellness (APP-06) | **COMPLETE — both approved and locked 28 Nov 2026, 19:59.** `docs/design/proposals/review-package-1-recovery-sleep/` |
-| 2 | Onboarding closure: Athletic Roster, Activity Library, Build Your Week, Equipment sheet | **Presented 28 Nov 2026 — awaiting the owner's decision.** `docs/design/proposals/review-package-2-onboarding-closure/` |
-| 3 | Coach: timeline, conversation, decision sheets, training proposals, explanation and approval | Not started |
+| 2 | Onboarding closure | **Reduced to the outstanding differences only (owner, 28 Nov 23:00):** four Athletic Roster differences, the extended catalogue, the Equipment wording. Build Your Week locked. One board: `docs/design/assets/S03_S05_outstanding_differences.png` — awaiting the decision. |
+| 3 | Coach | **Existing work recovered and sorted 28 Nov** (`decisions/2026-11-28_review-procedure-correction-and-reconciliation.md`). Review change is approved; timeline and Ask need one final visual decision; a short list is genuinely unfinished. |
 | 4 | Metric detail pages: Resting HR, HRV, FTP, the rest; one reusable template | Not started |
 | 5 | Workout and session details: ride record, workout log, planned-session view | Not started |
 | 6 | Remaining Home items: Trends interactions, Weekly overview, conditional states, Train emblem | Not started |
@@ -77,9 +82,9 @@ Screens found since the audit: the Sleep & Wellness daily journal (Morning, Even
 | HOME-I | Sleep row on Home | Home | Part of APP-01 | Approved and locked | Yes | Working UI in Cyclift Lab. It currently opens the older Recovery page | None on Home. |
 | APP-06 | Sleep & Wellness — dashboard, journal, All measures, urgent-care component | Home › Sleep row | Refined mockups of 25 Nov with five added views and twelve minor refinements; owner 28 Nov 19:59 | Approved and locked | Yes | Design mockup only | None. |
 | HOME-J | Coach card on Home | Home | Part of APP-01 (the one approved change) | Approved and locked | Yes | Working UI in Cyclift Lab (check 55) | None. |
-| COA-01 | Coach page — timeline | Home › Coach card | Sheet G1 (15 Nov) — pending owner review | Designed but not reviewed | No | Working UI, but its structure is not sheet G1 | Review of G1 against the running page. |
-| COA-02 | Coach page — conversation | Coach page | Sheet G2 (15 Nov) — pending owner review | Designed but not reviewed | No | Working UI (rules-based replies, labelled as such) | Review. |
-| COA-03 | Coach decision sheets (training proposal, FTP suggestion, 'Why') | Coach page | None | Designed but not reviewed | No | Working UI (existing) | Not reviewed. |
+| COA-01 | Coach page — timeline | Home › Coach card | Sheet G1 (15 Nov), named by the owner as the Coach reference 17 and 18 Nov; no separate approval recorded | Awaiting approval | No | Working UI built to G1 (Lab 46; check 62) | A final visual decision on the existing design. Entry types not yet built are functional items. |
+| COA-02 | Coach page — Ask | Coach page | Sheet G2 with the owner’s 16 Nov 20:37 decision (interactive chat; rules-based answers; “AI not connected” stated) | Awaiting approval | No | Working UI (Lab 46) | A final visual decision on the existing design. |
+| COA-03 | Coach — Review change and decision outcomes (Approve, Decline, Not now, Undo) | Coach page; Plan | Layout approved by the owner 19 Nov 20:06 (“no further redesign”); Not now rule 19 Nov 01:11 | Approved and locked | Yes | Working UI (check 21) | None. |
 | HOME-K | Trends section on Home (Activity and Recovery tabs) | Home | Part of APP-01 (appearance) | Approved and locked | Yes | Working UI in Cyclift Lab | None for the appearance. |
 | HOME-L | Trends interactions — tab change, point inspection, information sheet | Home › Trends | None | Designed but not reviewed | No | Working UI (existing) | Not yet captured or reviewed state by state. |
 | HOME-M | Key metrics tiles on Home | Home | Part of APP-01; content chosen in APP-08 | Approved and locked | Yes | Working UI in Cyclift Lab | None. |
@@ -89,7 +94,7 @@ Screens found since the audit: the Sleep & Wellness daily journal (Morning, Even
 | KM-HRV | HRV page | Key Metrics hub | None (next in the order you set) | Not designed | No | Older page only | Design and review. |
 | KM-FTP | FTP page | Key Metrics hub | None | Not designed | No | Older page only | Design and review. |
 | KM-OTH | Remaining metric detail pages (group — not yet counted one by one) | Key Metrics hub | None | Not designed | No | Not confirmed page by page | Inventory first. One shared metric-page template could be approved once and applied to all. |
-| NAV-01 | Bottom navigation and Train control | All main tabs | Navigation v1.2 rev 1.1 (15 Nov); kept unchanged by the Home lock | Approved with minor refinements | Yes | Working UI (Lab 32, measured) | Final Train emblem choice; confirm the 'no content showing under the dock' correction on a build. |
+| NAV-01 | Bottom navigation and Train control | All main tabs | Navigation v1.2 rev 1.1; owner 15 Nov; kept unchanged by the Home lock | Approved with minor refinements | Yes | Working UI (Lab 32, measured) | Only the final Train emblem choice (pending since 14 Nov). |
 | HOME-N | Conditional Home states and sheets — set-up banner, health hold, reschedule, swap, recovery guidance, ride duration | Home | None | Designed but not reviewed | No | Exist in the app; not confirmed which appear on the approved Home | Capture each state, then review. |
 
 ### Onboarding
@@ -98,11 +103,11 @@ Screens found since the audit: the Sleep & Wellness daily journal (Morning, Even
 |---|---|---|---|---|---|---|---|
 | ONB-01 | Welcome | First launch | Owner 20 Nov 16:59; locked 17:01 | Approved and locked | Yes | Working UI in Cyclift Lab | None. |
 | ONB-02 | About You — personal information (name, date of birth, weight, height, units) | Onboarding 1 of 7 | Commit 9dd5a862; owner 20 Nov 22:00 | Approved and locked | Yes | Working UI in Cyclift Lab | None. |
-| ONB-03 | Athletic Roster — sports and activities | Onboarding 2 of 7 | Sheets Z2 / Z3 approved as the visual baseline 20 Nov 23:04 | Awaiting approval | No | Working UI in Cyclift Lab | Your visual verdict on the built screen. Four deviations from the sheets to accept or reject. |
-| ONB-03a | Activity library sheet ('Browse all activities') | Athletic Roster | Sheet Z3 | Awaiting approval | No | Working UI in Cyclift Lab | Same verdict. The library groups by sport; the sheet groups by capability. |
+| ONB-03 | Athletic Roster — sports and activities | Onboarding 2 of 7 | Sheets Z2 / Z3, approved visual baseline 20 Nov 23:04 | Approved with minor refinements | Baseline approved | Working UI in Cyclift Lab (check 89) | Four differences from the sheets await a decision — nothing else. |
+| ONB-03a | Activity library sheet (“Browse all activities”) | Athletic Roster | Sheet Z3, approved visual baseline 20 Nov 23:04 | Approved with minor refinements | Baseline approved | Working UI in Cyclift Lab (check 89) | Grouping difference and the extended catalogue await a decision. |
 | ONB-04 | Goals — goals, main goal, experience level, training-mix summary | Onboarding 3 of 7 | Commit ac046799; owner 21 Nov 20:50 | Approved and locked | Yes | Working UI in Cyclift Lab | None. |
-| ONB-05 | Build Your Week — availability, sessions, training preferences | Onboarding 4 of 7 | Calendar layout approved 22 Nov 13:34 (run 39) | Approved with minor refinements | Not recorded as locked | Working UI in Cyclift Lab | Confirm which screenshot the chosen layout refers to; lock. |
-| ONB-05a | Equipment sheet | Build Your Week | Presentation approved 22 Nov 14:36 (run 41) | Approved with minor refinements | Not recorded as locked | Working UI in Cyclift Lab | The refined wording, built afterwards, has not been seen by you. |
+| ONB-05 | Build Your Week — availability, sessions, training preferences | Onboarding 4 of 7 | Owner 22 Nov 13:34 (check 39) | Approved and locked | Yes | Working UI in Cyclift Lab (check 89) | None. No design difference found. |
+| ONB-05a | Equipment sheet | Build Your Week | Presentation approved 22 Nov 14:36 (check 41) | Approved with minor refinements | Presentation approved | Working UI in Cyclift Lab (check 89) | Only the refined wording awaits a decision. |
 | ONB-06 | Connect Your Devices — Apple Health, Apple Watch, sensors | Onboarding 5 of 7 | Commit a66577ee; owner 22 Nov 17:19 | Approved and locked | Yes | Working UI in Cyclift Lab | None. |
 | ONB-07 | Athlete Evolution — declared experience and stage | Onboarding 6 of 7 | Commit 2402aefa; owner 22 Nov 19:47 | Approved and locked | Yes | Working UI in Cyclift Lab | None. (Stage names are provisional labels; assessment is not activated — backlog.) |
 | ONB-08 | Athletic Blueprint — plan preview, approval, completion and hand-over to Home | Onboarding 7 of 7 | Commit d2ebe9f8; owner 23 Nov 00:12 | Approved and locked | Yes | Working UI in Cyclift Lab | None. |
@@ -111,11 +116,11 @@ Screens found since the audit: the Sleep & Wellness daily journal (Morning, Even
 
 | Screen ID | Screen / component | Parent screen | Approved version | UI/UX status | Locked | Implementation status | Remaining UI/UX work |
 |---|---|---|---|---|---|---|---|
-| PLAN-01 | Weekly Calendar (Plan landing) | Plan tab | Direction B visual foundation (12 Nov); sheet B1 | Direction approved | No | Working UI in Lab; compared with B1 only | Full review. Your build feedback: larger and more colourful than B1. |
-| PLAN-02 | Recurring Plan | Plan tab | Direction B; sheet B2 | Direction approved | No | Working UI in Lab; not compared | Full review. |
-| PLAN-03 | Add a goal sheet | Plan › goal card | Direction B; sheet B3 | Direction approved | No | Working UI in Lab; not compared | Review. |
-| PLAN-04 | Goal set-up and programme preview | Add a goal | Direction B; sheet B4 | Direction approved | No | Working UI in Lab; not compared | Review. |
-| PLAN-05 | Coach planning proposal | Plan › Coach row | Direction B; sheet B5 | Direction approved | No | Not confirmed as built | Review; align with the Coach page. |
+| PLAN-01 | Weekly Calendar (Plan landing) | Plan tab | Direction B, the accepted foundation (12 Nov); sheet B1 | Direction approved | No | Working UI in Lab; compared with B1 only | Continue from B1 as drawn (owner 19 Nov); final visual decision only. |
+| PLAN-02 | Recurring Plan | Plan tab | Direction B, the accepted foundation (12 Nov); sheet B2 | Direction approved | No | Working UI in Lab; not compared | Continue from B2; final visual decision only. |
+| PLAN-03 | Add a goal sheet | Plan › goal card | Direction B, the accepted foundation (12 Nov); sheet B3 | Direction approved | No | Working UI in Lab; not compared | Review. |
+| PLAN-04 | Goal set-up and programme preview | Add a goal | Direction B, the accepted foundation (12 Nov); sheet B4 | Direction approved | No | Working UI in Lab; not compared | Review. |
+| PLAN-05 | Coach planning proposal | Plan › Coach row | Direction B, the accepted foundation (12 Nov); sheet B5 | Direction approved | No | Not confirmed as built | Review; align with the Coach page. |
 | PLAN-06 | Session editing — move to any day, skip, remove, edit scope | Plan › a session | Wireframe W5 only | Designed but not reviewed | No | Partly existing | Visual design and review. |
 | PLAN-07 | Session states — missed with linked replacement, conflicts, linked sessions | Plan › Weekly Calendar | Wireframes W2, W3, W10 only | Designed but not reviewed | No | Partly existing | Visual design and review. |
 | PLAN-08 | Secondary Plan screens | Plan | Wireframe W6 only | Designed but not reviewed | No | Partly existing | Inventory, visual design and review. |
@@ -124,8 +129,8 @@ Screens found since the audit: the Sleep & Wellness daily journal (Morning, Even
 
 | Screen ID | Screen / component | Parent screen | Approved version | UI/UX status | Locked | Implementation status | Remaining UI/UX work |
 |---|---|---|---|---|---|---|---|
-| PROG-01 | Progress landing — compact hero and Evolution track | Progress tab | Compact hero approved 13 Nov (sheets PH1–PH5) | Direction approved | No | Working UI in Lab | Full review of the built screen. |
-| PROG-02 | Landing sections (hybrid, endurance, strength, consistency) | Progress landing | Variant A direction and landing order (13 Nov) | Direction approved | No | Working UI in Lab on real records (Lab 39) | Review after the duplication decision. |
+| PROG-01 | Progress landing — compact hero and Evolution Track | Progress tab | Approved visual baseline, owner 13 Nov 21:17 (sheets PH1–PH5) | Approved and locked | Baseline approved | Working UI in Lab | None for the design. |
+| PROG-02 | Landing sections (v2.3 analytical sections) | Progress landing | The 13 Nov decision keeps the v2.3 sections as the design reference; landing order approved | Approved with minor refinements | Reference kept | Working UI in Lab on real records (Lab 39) | Review only for duplication with the approved Home analytical pages. |
 | PROG-03 | Endurance detail | Progress | Detail sheets only | Designed but not reviewed | No | Working UI | Duplicates approved Endurance Performance. |
 | PROG-04 | Strength detail | Progress | Detail sheets only | Designed but not reviewed | No | Working UI | Duplicates approved Strength Performance. |
 | PROG-05 | Consistency detail | Progress | Detail sheets only | Designed but not reviewed | No | Working UI | Duplicates the approved Consistency Dashboard. |
@@ -141,14 +146,14 @@ Screens found since the audit: the Sleep & Wellness daily journal (Morning, Even
 
 | Screen ID | Screen / component | Parent screen | Approved version | UI/UX status | Locked | Implementation status | Remaining UI/UX work |
 |---|---|---|---|---|---|---|---|
-| TRN-01 | Compact Train panel | Train control | v1.4 design baseline (14 Nov); sheets 06b, 06c | Direction approved | No | Working UI in Lab (Lab 32) | Screen-by-screen confirmation. |
-| TRN-02 | Full Training Hub | Train panel | v1.4; sheets 06b, 06c | Direction approved | No | Working UI in Lab | Confirmation. |
-| TRN-03 | Strength preparation | Training Hub | v1.4; sheets 01a, G3 | Direction approved | No | Working UI in Lab (Lab 33) | Decide on the extra 'More' button; confirm. |
-| TRN-04 | Strength recorder — sets, supersets, corrections | Training Hub | v1.4; sheets 04a–04c | Direction approved | No | Working UI; a superset has not been seen on screen | Visual comparison; superset state. |
-| TRN-05 | Cycling recorder — focus, map, sensors, pause, finish | Training Hub | v1.4; sheets 05a, 05b | Direction approved | No | Lab shows a labelled simulation; no map in Lab | Visual comparison. |
-| TRN-06 | Finish and save | Recorder | v1.4; sheets 06e, 06f | Direction approved | No | Working, but the layout is not the approved one | Bring to the sheet, then confirm. |
-| TRN-07 | Post-session review (Intensity, Performance, Effort) | Finish | v1.4; sheet 06a | Direction approved | No | Working, but the layout is not the approved one | Bring to the sheet, then confirm. |
-| TRN-08 | Recovery activity interface | Training Hub | v1.4; sheet 06d (concept) | Direction approved | No | Not built | Design to final and review. |
+| TRN-01 | Compact Train panel | Train control | Training Hub v1.4 design baseline; owner 14 Nov; sheets 06b, 06c | Approved and locked | Baseline approved | Working UI in Lab (Lab 32) | None known. |
+| TRN-02 | Full Training Hub | Train panel | Training Hub v1.4 design baseline; owner 14 Nov; sheets 06b, 06c | Approved and locked | Baseline approved | Working UI in Lab | None known. |
+| TRN-03 | Strength preparation | Training Hub | Training Hub v1.4 design baseline; owner 14 Nov; sheets 01a, G3 | Approved and locked | Baseline approved | Working UI in Lab (Lab 33) | Implementation difference only: an extra “More” button (kept provisionally, owner 18 Nov). |
+| TRN-04 | Strength recorder — sets, supersets, corrections | Training Hub | Training Hub v1.4 design baseline; owner 14 Nov; sheets 04a–04c | Approved and locked | Baseline approved | Working UI; a superset has not been seen on screen | None for the design. Verification outstanding. |
+| TRN-05 | Cycling recorder — focus, map, sensors, pause, finish | Training Hub | Training Hub v1.4 design baseline; owner 14 Nov; sheets 05a, 05b | Approved and locked | Baseline approved | Lab shows a labelled simulation; no map in Lab | None for the design. Verification outstanding. |
+| TRN-06 | Finish and save | Recorder | Training Hub v1.4 design baseline; owner 14 Nov; sheets 06e, 06f | Approved and locked | Baseline approved | Working, but the layout differs from the sheets | Implementation difference: build to the sheets. No design decision. |
+| TRN-07 | Post-session review (Intensity, Performance, Effort) | Finish | Training Hub v1.4 design baseline; owner 14 Nov; sheet 06a; three independent optional values, owner 16 Nov | Approved and locked | Baseline approved | Working, but the layout differs from the sheet | Implementation difference: build to the sheet. No design decision. |
+| TRN-08 | Recovery activity interface | Training Hub | Training Hub v1.4 design baseline; owner 14 Nov; sheet 06d, approved as a concept | Approved with minor refinements | Concept approved | Not built | Unresolved screen: the concept needs a final design. |
 
 ### Profile and settings
 
@@ -239,7 +244,7 @@ The approved onboarding is Welcome plus seven pages (design phase closed by the 
 
 - [ ] One consolidated reference of every approved board, built from the design register.
 
-**In review now: Package 2 — Onboarding closure.**
+**Awaiting the owner: the outstanding onboarding differences; then the Coach visual decision.**
 
 ## References to approved boards and versions
 

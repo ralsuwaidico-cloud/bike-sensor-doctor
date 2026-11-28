@@ -4,7 +4,7 @@
 # decision — a revision is appended to `history` and the earlier one is kept as superseded.
 # Status words are never interchangeable: approved / implemented / compiled / simulator-verified / physically verified.
 
-UPDATED = "28 Nov 2026, 20:50 (Dubai)"
+UPDATED = "28 Nov 2026, 23:45 (Dubai)"
 
 # Approved product direction (owner, 21 Nov 2026): five separate facts per sport. Change a cell only when the thing works.
 CAPABILITY = [
@@ -323,7 +323,8 @@ SCREENS = [
                             "many activities (shortened in 1a414ccb; reads in full in fast check 30); capability lines wrap to two rows; with six starter rows the Browse row sits at the fold.",
         functional_verification="PARTLY, simulator only (fast check 28). Logic tests: 15 for the roster (578 in all passing): catalogue, truthful capability, unlimited "
                                 "selection, any activity main, identity examples, training type from plannable activities only, additive storage, older records unchanged.",
-        remaining=["REVIEW PACKAGE 2 (28 Nov 2026) — RECOMMENDED, awaiting the owner: approve the current screen (check 89) as final and accept the four deviations; extend the catalogue by twelve activities in two new groups (Rowing; Pilates & studio) plus additions to Strength and Mobility & recovery — drawn as a mockup, not built; shorten the capability line in 'Also training'. The page scrolls with five or more activities.",
+        remaining=['STANDING CORRECTED 28 Nov 2026, 23:00: sheets Z2 / Z3 are the APPROVED VISUAL BASELINE (20 Nov 23:04) and are not under review. Only the four differences in the build and the extended catalogue await a decision — board S03_S05_outstanding_differences.png.',
+                 "REVIEW PACKAGE 2 (28 Nov 2026) — RECOMMENDED, awaiting the owner: approve the current screen (check 89) as final and accept the four deviations; extend the catalogue by twelve activities in two new groups (Rowing; Pilates & studio) plus additions to Strength and Mobility & recovery — drawn as a mockup, not built; shorten the capability line in 'Also training'. The page scrolls with five or more activities.",
                  "Owner's visual verdict on the implementation.",
                    "DECIDED 21 Nov 2026 (00:46 / 00:49) and implemented at 9834cb7f: an athlete whose roster has nothing Cyclift can plan (for example a runner) now "
                    "continues and finishes onboarding without a plan (see Screen 4). The earlier 'cannot continue' behaviour and its check are SUPERSEDED. Capability wording now "
@@ -338,7 +339,8 @@ SCREENS = [
                    "Not checked: redesigned main app, full Lab regression, large text, other themes, real iPhone. Profile's older \"Other sports\" list still shows only the "
                    "earlier closed list (kept in step with the roster; its redesign belongs to the Profile review).",
                    "An older build does not see the newer selections (it reads the earlier sports list, which still receives every activity it can name)."],
-        images=[('S03_S05_p2_6_design_history.png', 'REVIEW PACKAGE 2 — earlier design sheets as drawn: Y2, Z1, Y4 and the Screen 5 comparison board of 21 Nov.'),
+        images=[('S03_S05_outstanding_differences.png', 'THE ONLY ONBOARDING DIFFERENCES STILL NEEDING A DECISION (28 Nov 2026): four Athletic Roster differences from Z2 / Z3, the extended catalogue (mockup), the Equipment wording; Build Your Week shown as unchanged.'),
+                 ('S03_S05_p2_6_design_history.png', 'REVIEW PACKAGE 2 — earlier design sheets as drawn: Y2, Z1, Y4 and the Screen 5 comparison board of 21 Nov.'),
                  ('S03_p2_1_roster_empty.png', "REVIEW PACKAGE 2 (28 Nov 2026) — FOR THE OWNER'S DECISION. Athletic Roster, nothing selected: sheet Z2, Build 6, Build 7, first multisport build, current (check 89)."),
                  ('S03_p2_2_roster_selected.png', 'REVIEW PACKAGE 2 — Athletic Roster with activities selected: sheet Z2, Build 7, multisport build, current (check 89).'),
                  ('S03_p2_3_library.png', 'REVIEW PACKAGE 2 — Activity Library: sheet Z3, Builds 6 and 7, first multisport build, current (check 89), and a PROPOSED DESIGN MOCKUP of the extended catalogue (12 activities added; not implemented, not approved).'),
@@ -352,7 +354,8 @@ SCREENS = [
         history=[("15 Nov 2026", "Onboarding v3.4 Athletic Roster selected as the page 2 design baseline (sheets Z1–Z6).", "IN FORCE (visual)"),
                  ("20 Nov 2026, 23:04", "Z2 / Z3 approved as the Screen 3 visual baseline. Product requirement changed: multi-sport, extensible athletic "
                   "roster; identity from selected activities; selection, recording and planning kept as separate concepts; no fake support.", "IN FORCE"),
-                 ('28 Nov 2026, 20:12', "Review Package 2 (Onboarding closure) presented for the owner's decision: every recovered version, the approved reference, the current simulator screens of focused check 89 (run 46163083106, commit 178967e7, three checks passed), recommendations. No design or code changed.", "PRESENTED — awaiting the owner's decision")],
+                 ('28 Nov 2026, 20:12', "Review Package 2 (Onboarding closure) presented for the owner's decision: every recovered version, the approved reference, the current simulator screens of focused check 89 (run 46163083106, commit 178967e7, three checks passed), recommendations. No design or code changed.", "PRESENTED — awaiting the owner's decision"),
+                 ('28 Nov 2026, 23:00', "'Stop Repeating Approved UI/UX Work': an approved design stays approved when unbuilt, built differently, unverified or without a separate lock entry; only differences needing a decision are presented. Onboarding is not reviewed again: one board of outstanding differences replaces the six-board package.", 'IN FORCE')],
     ),
     dict(
         number=4, id="ONB-04", name="Goals",
@@ -570,7 +573,8 @@ SCREENS = [
                 ("Physically verified on iPhone", "NO", "")],
         visual_verification="APPROVED by the owner: calendar, day editor and weekly summary on 22 Nov 2026 13:34 (commit 8dbbd54a); Equipment presentation on 22 Nov 14:36 (commit e5f4819a). The sheet wording refined afterwards (48466cec) has not itself been visually reviewed. Obsidian, iPhone 15 Pro simulator only.",
         functional_verification="Lab simulator: passed at 83ed8066 (see stages). Not verified: larger text on this commit, other themes, redesigned main app, full Lab regression, physical iPhone.",
-        remaining=["REVIEW PACKAGE 2 (28 Nov 2026) — RECOMMENDED, awaiting the owner: lock the current screen (check 89); approve the refined Equipment wording; move the line that explains the bookmark mark ('Saved to your profile. Not used to choose exercises yet.') above the list, where it is visible without scrolling. The 'which screenshot' question is settled by the 22 Nov 13:34 approval, which names run39_s5.png.",
+        remaining=["STANDING CORRECTED 28 Nov 2026, 23:00: Build Your Week is APPROVED AND LOCKED on the owner's approval of 22 Nov 13:34; no design difference was found in the current build (check 89). The Equipment presentation is approved (22 Nov 14:36); only its refined wording awaits a decision.",
+                 "REVIEW PACKAGE 2 (28 Nov 2026) — RECOMMENDED, awaiting the owner: lock the current screen (check 89); approve the refined Equipment wording; move the line that explains the bookmark mark ('Saved to your profile. Not used to choose exercises yet.') above the list, where it is visible without scrolling. The 'which screenshot' question is settled by the 22 Nov 13:34 approval, which names run39_s5.png.",
                  "Owner's visual verdict on the screenshots (sent 21 Nov).",
                    "OUTSTANDING — larger text sizes, the other five themes, VoiceOver, the redesigned main app, the full Lab regression and a physical iPhone. The "
                    "seven-page journey, the mixed-roster check and the large-text check were not re-run on 48466cec.",
@@ -616,7 +620,8 @@ SCREENS = [
                  ("22 Nov 2026, 14:36", "APPROVED: the Equipment presentation of run41_s5_equipment.png, commit e5f4819a — four environments, compact row and Edit "
                   "action, separate checklist sheet, individual items, independent selections per environment, effect on eligible exercises where the planner "
                   "supports it, no checklist permanently expanded on the page. With six final conditions (see Mandatory functionality).", "IN FORCE"),
-                 ('28 Nov 2026, 20:12', "Review Package 2 (Onboarding closure) presented for the owner's decision: every recovered version, the approved reference, the current simulator screens of focused check 89 (run 46163083106, commit 178967e7, three checks passed), recommendations. No design or code changed.", "PRESENTED — awaiting the owner's decision")],
+                 ('28 Nov 2026, 20:12', "Review Package 2 (Onboarding closure) presented for the owner's decision: every recovered version, the approved reference, the current simulator screens of focused check 89 (run 46163083106, commit 178967e7, three checks passed), recommendations. No design or code changed.", "PRESENTED — awaiting the owner's decision"),
+                 ('28 Nov 2026, 23:00', "'Stop Repeating Approved UI/UX Work': an approved design stays approved when unbuilt, built differently, unverified or without a separate lock entry; only differences needing a decision are presented. Onboarding is not reviewed again: one board of outstanding differences replaces the six-board package.", 'IN FORCE')],
     ),
     dict(
         number=6, id="ONB-06", name="Connect Your Devices",
