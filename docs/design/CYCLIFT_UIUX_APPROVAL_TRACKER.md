@@ -1,6 +1,6 @@
 # Cyclift — UI/UX approval tracker and application screen inventory
 
-Updated: 28 Nov 2026, 14:00 (Dubai) · Audit requested by the owner 28 Nov 2026, 11:49 · Level 2 (tracker)
+Updated: 28 Nov 2026, 20:45 (Dubai) · Audit requested by the owner 28 Nov 2026, 11:49 · Level 2 (tracker)
 
 ## How to read this
 
@@ -14,17 +14,17 @@ Updated: 28 Nov 2026, 14:00 (Dubai) · Audit requested by the owner 28 Nov 2026,
 
 | Area | Approved | Identified | Complete | Approved and locked | Approved with minor refinements | Direction approved | Awaiting approval | Under review | Designed but not reviewed | Not designed |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Home and its associated screens | 17 | 32 | 53% | 16 | 1 | 1 | 1 | 1 | 9 | 3 |
+| Home and its associated screens | 19 | 32 | 59% | 18 | 1 | 0 | 0 | 1 | 9 | 3 |
 | Onboarding | 8 | 10 | 80% | 6 | 2 | 0 | 2 | 0 | 0 | 0 |
 | Plan | 0 | 8 | 0% | 0 | 0 | 5 | 0 | 0 | 3 | 0 |
 | Progress | 0 | 12 | 0% | 0 | 0 | 2 | 0 | 0 | 10 | 0 |
 | Training Hub | 0 | 8 | 0% | 0 | 0 | 8 | 0 | 0 | 0 | 0 |
 | Profile and settings | 0 | 10 | 0% | 0 | 0 | 8 | 0 | 0 | 2 | 0 |
-| Overall application UI/UX (inventoried screens) | 25 | 80 | 31% | 22 | 3 | 24 | 3 | 1 | 24 | 3 |
+| Overall application UI/UX (inventoried screens) | 27 | 80 | 34% | 24 | 3 | 23 | 2 | 1 | 24 | 3 |
 
 Two judgements behind these figures:
 
-- Area-level approvals given on 12–15 Nov, before the screen-by-screen workflow began (Training Hub v1.4 design baseline, Plan Direction B, Progress compact hero, Profile six-section architecture), are recorded here as 'Direction approved': no screen in those areas has been individually approved and locked, and several built screens differ from their sheets. If the owner treats the Training Hub v1.4 baseline as final, its 8 rows move to approved and the overall figure becomes 33 of 80 (41%).
+- Area-level approvals given on 12–15 Nov, before the screen-by-screen workflow began (Training Hub v1.4 design baseline, Plan Direction B, Progress compact hero, Profile six-section architecture), are recorded here as 'Direction approved': no screen in those areas has been individually approved and locked, and several built screens differ from their sheets. Training Hub v1.4 stays the accepted direction; its screens are approved only in their own review package (owner, 28 Nov 12:38).
 - Navigation v1.2 rev 1.1 was approved on 15 Nov and kept unchanged by the Home lock, so it is counted as approved; the final Train emblem choice is still open.
 
 ## Owner's decisions on this audit (28 Nov 2026, 12:38)
@@ -39,8 +39,8 @@ Two judgements behind these figures:
 
 | # | Package | State |
 |---|---|---|
-| 1 | Recovery Dashboard (APP-04) and Sleep & Wellness (APP-06) | **Presented 28 Nov 2026 — awaiting the owner's selection.** `docs/design/proposals/review-package-1-recovery-sleep/` |
-| 2 | Onboarding closure: Athletic Roster, Activity Library, Build Your Week, Equipment sheet | Not started |
+| 1 | Recovery Dashboard (APP-04) and Sleep & Wellness (APP-06) | **COMPLETE — both approved and locked 28 Nov 2026, 19:59.** `docs/design/proposals/review-package-1-recovery-sleep/` |
+| 2 | Onboarding closure: Athletic Roster, Activity Library, Build Your Week, Equipment sheet | **Presented 28 Nov 2026 — awaiting the owner's decision.** `docs/design/proposals/review-package-2-onboarding-closure/` |
 | 3 | Coach: timeline, conversation, decision sheets, training proposals, explanation and approval | Not started |
 | 4 | Metric detail pages: Resting HR, HRV, FTP, the rest; one reusable template | Not started |
 | 5 | Workout and session details: ride record, workout log, planned-session view | Not started |
@@ -63,7 +63,7 @@ Screens found since the audit: the Sleep & Wellness daily journal (Morning, Even
 | HOME-A | Profile avatar in the Home header (entry to Profile) | Home | Part of APP-01; avatar-only access decided 14–15 Nov | Approved and locked | Yes | Working UI in Cyclift Lab | None on Home. Its destination is listed under Profile. |
 | APP-02 | Consistency Dashboard | Home › Consistency ring | Focused check 61; owner 23 Nov 19:55 | Approved and locked | Yes | Working UI in Cyclift Lab | None. |
 | APP-03 | Training Mix Dashboard | Home › Training Mix ring | Focused check 68; owner 24 Nov 18:29 | Approved and locked | Yes | Working UI in Cyclift Lab | None. |
-| APP-04 | Recovery Dashboard | Home › Recovery ring | Direction accepted 24 Nov 10:22; three corrections shown in check 66 | Awaiting approval | No | Working UI in Cyclift Lab (check 66) | Your final approval of the three corrections; one small decision on the one-line floating label. |
+| APP-04 | Recovery Dashboard | Home › Recovery ring | Dashboard v2 (check 66) with seven minor refinements; owner 28 Nov 19:59 | Approved and locked | Yes | Working UI in Cyclift Lab (check 66). The approved refinements are not built | None. |
 | HOME-B | Weekly training calendar on Home | Home | Part of APP-01 | Approved and locked | Yes | Working UI in Cyclift Lab | None. |
 | APP-05 | Day page (Daily Training Overview) | Home › a calendar day | Focused check 76; owner 25 Nov 19:21 | Approved and locked | Yes | Working UI in Cyclift Lab | None. |
 | HOME-C | Weekly overview (older drill-down page) | Consistency Dashboard › View week; also reused by Plan | None | Designed but not reviewed | No | Working UI (existing page) | Never reviewed. It counts some sessions differently from the approved Consistency Dashboard — decide keep, restyle or retire. |
@@ -75,7 +75,7 @@ Screens found since the audit: the Sleep & Wellness daily journal (Morning, Even
 | APP-10 | Strength Performance | Home › Strength card | Revision 1.1 with nine minor refinements; owner 28 Nov 11:47 | Approved and locked | Yes | Design mockup only. The older 'Strength summary' is still the working page | None. Refinements are drawn in the approved boards. |
 | HOME-H | Workout log (one strength record) | Strength Performance; Day page | None | Designed but not reviewed | No | Working UI (existing) | Not reviewed. Known: red trend line and pure-black background do not match the approved pages. |
 | HOME-I | Sleep row on Home | Home | Part of APP-01 | Approved and locked | Yes | Working UI in Cyclift Lab. It currently opens the older Recovery page | None on Home. |
-| APP-06 | Sleep & Wellness | Home › Sleep row | Direction approved 25 Nov 20:11, subject to ten refinements | Direction approved | No | Design mockup only | Your visual approval of the refined mockups. The 30- and 90-day views, 'More' measures, normalised view and sources panel are described but not drawn. |
+| APP-06 | Sleep & Wellness — dashboard, journal, All measures, urgent-care component | Home › Sleep row | Refined mockups of 25 Nov with five added views and twelve minor refinements; owner 28 Nov 19:59 | Approved and locked | Yes | Design mockup only | None. |
 | HOME-J | Coach card on Home | Home | Part of APP-01 (the one approved change) | Approved and locked | Yes | Working UI in Cyclift Lab (check 55) | None. |
 | COA-01 | Coach page — timeline | Home › Coach card | Sheet G1 (15 Nov) — pending owner review | Designed but not reviewed | No | Working UI, but its structure is not sheet G1 | Review of G1 against the running page. |
 | COA-02 | Coach page — conversation | Coach page | Sheet G2 (15 Nov) — pending owner review | Designed but not reviewed | No | Working UI (rules-based replies, labelled as such) | Review. |
@@ -209,8 +209,7 @@ The approved onboarding is Welcome plus seven pages (design phase closed by the 
 
 ### 1 · Close Home
 
-- [ ] Recovery Dashboard (APP-04) — a decision only; the evidence (check 66) is already presented.
-- [ ] Sleep row → Sleep & Wellness (APP-06) — approve the refined mockups. A capture of today's row and destination is running (focused check 88).
+- [ ] DONE 28 Nov — Recovery Dashboard (APP-04) and Sleep & Wellness (APP-06) approved and locked.
 - [ ] Coach card → Coach page, conversation and decision sheets (COA-01 to 03).
 - [ ] Key metric pages — decide Resting HR (APP-07), then approve ONE shared metric-page template for HRV, FTP and the rest instead of reviewing each page separately.
 - [ ] Nested records in one sitting — ride record, workout log, planned-session view, Weekly overview.
@@ -240,7 +239,7 @@ The approved onboarding is Welcome plus seven pages (design phase closed by the 
 
 - [ ] One consolidated reference of every approved board, built from the design register.
 
-**In review now: Package 1 — Recovery Dashboard (APP-04) and Sleep & Wellness (APP-06).**
+**In review now: Package 2 — Onboarding closure.**
 
 ## References to approved boards and versions
 

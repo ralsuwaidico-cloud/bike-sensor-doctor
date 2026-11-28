@@ -1,6 +1,6 @@
 # Cyclift — functional development backlog
 
-**Version:** 0.2 · 28 Nov 2026, 14:00 (Dubai) · Level 2 · Status: Current.
+**Version:** 0.3 · 28 Nov 2026, 20:45 (Dubai) · Level 2 · Status: Current.
 Created by the owner's decision of 28 Nov 2026, 11:47 (`decisions/2026-11-28_uiux-first-workflow-and-strength-performance-approval.md`): UI/UX approval and functional development are tracked apart. UI/UX status lives in `docs/design/CYCLIFT_UIUX_APPROVAL_TRACKER.md`.
 
 **Nothing in this backlog is approved for implementation, and nothing in it is finalised.** A method listed as a "candidate" is a proposal kept for the functionality phase. No item here may be presented in the app as working until it has been built, validated and verified.
@@ -53,7 +53,7 @@ Full text: `docs/design/CYCLIFT_APPROVED_SCREENS.md`.
 | Coach: AI conversation, fueling guidance, extended policy vocabulary | Not authorised / not reviewed |
 | Arabic localisation; data import and recovery | Not started |
 
-## 3a. Recovery Dashboard and Sleep & Wellness — recorded with Review Package 1 (28 Nov 2026)
+## 3a. Recovery Dashboard and Sleep & Wellness — both UI/UX approved and locked 28 Nov 2026, 19:59
 
 | Item | State |
 |---|---|
@@ -63,8 +63,11 @@ Full text: `docs/design/CYCLIFT_APPROVED_SCREENS.md`.
 | Manual and measured sleep kept side by side with source and time | Not built |
 | Association rules behind the Coach card (minimum seven paired days, tentative wording) | Not defined |
 | Usual-range rule applied to entered values (normalised view) | Not defined. The rule exists only for measured readings |
-| Urgent-care wording and trigger; whether other symptoms get the same handling | Owner's decision at UI review; wording then to be reviewed |
-| Retiring the older Recovery page; where "Today — Train as planned" goes, if anywhere | Owner's decision in Review Package 1 |
+| Urgent-care component: exact medical wording, triggering symptoms, escalation criteria, suppression of training advice | **Requires qualified clinical review** (owner, 28 Nov 19:59). The component is approved as UI only and must be reusable for other concerning symptoms; guidance must not depend on completing or saving the journal. No additional screening questionnaires |
+| Personal sleep target (shown in the latest-night summary "if configured") | No target is stored today; setting and storage not built |
+| Building the approved Recovery refinements: usual-range status beneath each latest reading; removing the two links to the older page; label obstruction handling | Not built; implementation not requested |
+| Building Sleep & Wellness; pointing Home's Sleep row at it | Not built |
+| Retiring the older Recovery page | Only when BOTH Recovery Dashboard refinements and Sleep & Wellness are implemented (owner, 28 Nov 19:59). "Train as planned" is not carried forward; training recommendations belong to the Coach |
 | Re-capture of the Recovery "no readings" state on the corrected build | Outstanding verification |
 
 ## 4. Release blockers and verification — unchanged
