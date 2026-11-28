@@ -1,6 +1,6 @@
 # Cyclift — Approved Screens Report
 
-Last updated: 28 Nov 2026, 23:45 (Dubai) · Screens recorded: 18
+Last updated: 29 Nov 2026, 01:30 (Dubai) · Screens recorded: 18
 
 This is the cumulative record of every UI/UX decision the owner has approved. The latest explicitly approved decision for a screen is the source of truth. Older designs, provisional sketches, newer unapproved implementations and screenshots that merely passed a check never replace it. An earlier decision is never altered: a revision is added to the screen's history and the earlier one is kept as superseded.
 
@@ -288,8 +288,8 @@ Decided by the owner; requirements, not implemented features. Each is taken up w
 ## Screen 3 — Athletic Roster (ONB-03)
 
 - **Navigation location:** Onboarding · page 2 of 7, after About You. Opens the activity library as a sheet ("Browse all activities").
-- **Approval date:** 20 Nov 2026, 23:04 (visual baseline Z2 / Z3; multisport product requirement)
-- **Approval status:** APPROVED DESIGN AND REQUIREMENTS — implemented; owner's visual verification pending. NOT functionally complete
+- **Approval date:** 29 Nov 2026, 00:20 — UI/UX APPROVED AND LOCKED with the four accepted differences and the expanded catalogue. Visual baseline (sheets Z2 / Z3) approved 20 Nov 2026, 23:04; design and requirements 15 and 20 Nov.
+- **Approval status:** UI/UX APPROVED AND LOCKED (owner, 29 Nov 2026, 00:20). The Athletic Roster and Activity Library as they run in focused check 89, with: the library grouped by sport; six starter activities; every selected activity a genuine roster activity, not an interest; mobility and recovery activities as ordinary selections; the expanded catalogue (reference S03_ap_catalogue_reference.png) with the groups Rowing and Pilates & Studio, and yoga under Mobility & Recovery. Capability descriptions stay compact; unsupported functionality must not dominate the selection. BUILT except the twelve added activities and the shortened capability line, which are NOT built. Not to be reopened.
 - **Original design reference and source:** Onboarding v3.4 design sheets Z2 (the page) and Z3 (the activity library), selected as the page 2 baseline on 15 Nov 2026 and approved as the Screen 3 visual baseline on 20 Nov 2026. The sheets are illustrative drawings; they predate the multisport requirement, so their example activities and capability groupings are not binding.
 - **Implementation commit:** 43027d27 (catalogue, selection, identity, storage, Z2 / Z3 presentation), support sentence shortened in 1a414ccb; checked at 39a398f1 (branch ios/lab). Not in any TestFlight build.
 
@@ -312,6 +312,7 @@ Decided by the owner; requirements, not implemented features. Each is taken up w
 
 ### Mandatory functionality and dependencies
 
+- OWNER'S FINAL APPROVAL (29 Nov 2026, 00:20): group the Activity Library by sport, not by technical capability · six-option initial activity selection · every selected activity is a genuine roster activity · mobility and recovery activities are ordinary selectable activities · expanded catalogue approved: Rowing (indoor rowing, on-water rowing); Strength adds kettlebell, resistance bands, powerlifting, Olympic weightlifting, functional training; Pilates & Studio (Pilates, Reformer & Lagree); yoga under Mobility & Recovery · capability descriptions compact and informative; unsupported functionality must not visually dominate · the catalogue stays consistent with the approved Endurance and Strength Performance designs and keeps the discipline requirements identified there · missing functionality belongs in the functional backlog.
 - Three separate concepts in the model: selected activities (what the athlete practises), supported recording (what Cyclift can measure or log), supported planning (what Cyclift can schedule and prescribe).
 - An activity the planner or recorder does not support is retained as a selection where technically safe, with the limitation clearly disclosed; no training plans or measurements are manufactured for it.
 - Retained: sport selection and removal; main sport or priority selection; additional activities; hybrid balance where relevant; activity search and categories; persistence in the authoritative athlete model; supported cycling and strength planning and recording.
@@ -341,6 +342,7 @@ Decided by the owner; requirements, not implemented features. Each is taken up w
 
 ### Remaining work or limitations
 
+- LOCKED 29 Nov 2026. Not built: the twelve added catalogue activities; the shorter capability line in 'Also training'. Engines for every 'plans coming soon' activity are functional backlog items.
 - STANDING CORRECTED 28 Nov 2026, 23:00: sheets Z2 / Z3 are the APPROVED VISUAL BASELINE (20 Nov 23:04) and are not under review. Only the four differences in the build and the extended catalogue await a decision — board S03_S05_outstanding_differences.png.
 - REVIEW PACKAGE 2 (28 Nov 2026) — RECOMMENDED, awaiting the owner: approve the current screen (check 89) as final and accept the four deviations; extend the catalogue by twelve activities in two new groups (Rowing; Pilates & studio) plus additions to Strength and Mobility & recovery — drawn as a mockup, not built; shorten the capability line in 'Also training'. The page scrolls with five or more activities.
 - Owner's visual verdict on the implementation.
@@ -353,6 +355,7 @@ Decided by the owner; requirements, not implemented features. Each is taken up w
 
 ### Images
 
+- `assets/S03_ap_catalogue_reference.png` — APPROVED CATALOGUE REFERENCE (29 Nov 2026) — design mockup of the Activity Library with the twelve added activities marked ADDED. The added activities are not built.
 - `assets/S03_S05_outstanding_differences.png` — THE ONLY ONBOARDING DIFFERENCES STILL NEEDING A DECISION (28 Nov 2026): four Athletic Roster differences from Z2 / Z3, the extended catalogue (mockup), the Equipment wording; Build Your Week shown as unchanged.
 - `assets/S03_S05_p2_6_design_history.png` — REVIEW PACKAGE 2 — earlier design sheets as drawn: Y2, Z1, Y4 and the Screen 5 comparison board of 21 Nov.
 - `assets/S03_p2_1_roster_empty.png` — REVIEW PACKAGE 2 (28 Nov 2026) — FOR THE OWNER'S DECISION. Athletic Roster, nothing selected: sheet Z2, Build 6, Build 7, first multisport build, current (check 89).
@@ -374,6 +377,7 @@ Decided by the owner; requirements, not implemented features. Each is taken up w
 | 20 Nov 2026, 23:04 | Z2 / Z3 approved as the Screen 3 visual baseline. Product requirement changed: multi-sport, extensible athletic roster; identity from selected activities; selection, recording and planning kept as separate concepts; no fake support. | IN FORCE |
 | 28 Nov 2026, 20:12 | Review Package 2 (Onboarding closure) presented for the owner's decision: every recovered version, the approved reference, the current simulator screens of focused check 89 (run 46163083106, commit 178967e7, three checks passed), recommendations. No design or code changed. | PRESENTED — awaiting the owner's decision |
 | 28 Nov 2026, 23:00 | 'Stop Repeating Approved UI/UX Work': an approved design stays approved when unbuilt, built differently, unverified or without a separate lock entry; only differences needing a decision are presented. Onboarding is not reviewed again: one board of outstanding differences replaces the six-board package. | IN FORCE |
+| 29 Nov 2026, 00:20 | 'Close Onboarding and Coach UI/UX, Proceed to Plan': all six outstanding onboarding recommendations approved; the complete Onboarding UI/UX is locked; no onboarding screen is to be reopened. | IN FORCE — recorded |
 
 ---
 
@@ -474,7 +478,7 @@ Decided by the owner; requirements, not implemented features. Each is taken up w
 
 - **Navigation location:** Onboarding · page 4 of 7, after Goals. Every athlete builds their week here, including athletes whose sports have no planner yet.
 - **Approval date:** 21 Nov 2026, 21:18 (direction); calendar and scheduling layout 22 Nov 13:34; Equipment presentation 22 Nov 14:36
-- **Approval status:** VISUAL DESIGN APPROVED (calendar and scheduling: run39_s5.png, 8dbbd54a; Equipment: run41_s5_equipment.png, e5f4819a) — functional and copy refinements of 22 Nov 14:36 IMPLEMENTED AND SIMULATOR-VERIFIED (48466cec); the refined sheet wording has not itself been visually reviewed by the owner
+- **Approval status:** UI/UX APPROVED AND LOCKED. Build Your Week: owner, 22 Nov 2026, 13:34 (lock retained 29 Nov 2026, 00:20). Equipment presentation: owner, 22 Nov 14:36; refined Equipment wording approved 29 Nov 2026, 00:20, with the bookmark explanation ('Saved to your profile. Not used to choose exercises yet.') moved above the equipment list. BUILT as approved (focused check 89) except that move, which is NOT built. Not to be reopened.
 - **Original design reference and source:** The layout the owner chose from the Screen 5 comparison board (05_build_your_week.png): compact seven-day calendar, day editor, weekly totals, equipment selector and Continue — WITH REQUIRED CHANGES. The owner's own screenshot was not received with the decision; the layout is taken to be the current-implementation column of the board, whose elements match the decision's list. To be confirmed at visual review. Origin: onboarding v3.3 sheet Y4.
 - **Implementation commit:** Calendar and scheduling: 8dbbd54a. Equipment presentation: e5f4819a. Final conditions: 48466cec (branch ios/lab). Not in any TestFlight build.
 
@@ -545,6 +549,7 @@ Decided by the owner; requirements, not implemented features. Each is taken up w
 
 ### Remaining work or limitations
 
+- LOCKED 29 Nov 2026. Not built: the bookmark explanation above the equipment list.
 - STANDING CORRECTED 28 Nov 2026, 23:00: Build Your Week is APPROVED AND LOCKED on the owner's approval of 22 Nov 13:34; no design difference was found in the current build (check 89). The Equipment presentation is approved (22 Nov 14:36); only its refined wording awaits a decision.
 - REVIEW PACKAGE 2 (28 Nov 2026) — RECOMMENDED, awaiting the owner: lock the current screen (check 89); approve the refined Equipment wording; move the line that explains the bookmark mark ('Saved to your profile. Not used to choose exercises yet.') above the list, where it is visible without scrolling. The 'which screenshot' question is settled by the 22 Nov 13:34 approval, which names run39_s5.png.
 - Owner's visual verdict on the screenshots (sent 21 Nov).
@@ -576,6 +581,7 @@ Decided by the owner; requirements, not implemented features. Each is taken up w
 | 22 Nov 2026, 14:36 | APPROVED: the Equipment presentation of run41_s5_equipment.png, commit e5f4819a — four environments, compact row and Edit action, separate checklist sheet, individual items, independent selections per environment, effect on eligible exercises where the planner supports it, no checklist permanently expanded on the page. With six final conditions (see Mandatory functionality). | IN FORCE |
 | 28 Nov 2026, 20:12 | Review Package 2 (Onboarding closure) presented for the owner's decision: every recovered version, the approved reference, the current simulator screens of focused check 89 (run 46163083106, commit 178967e7, three checks passed), recommendations. No design or code changed. | PRESENTED — awaiting the owner's decision |
 | 28 Nov 2026, 23:00 | 'Stop Repeating Approved UI/UX Work': an approved design stays approved when unbuilt, built differently, unverified or without a separate lock entry; only differences needing a decision are presented. Onboarding is not reviewed again: one board of outstanding differences replaces the six-board package. | IN FORCE |
+| 29 Nov 2026, 00:20 | 'Close Onboarding and Coach UI/UX, Proceed to Plan': all six outstanding onboarding recommendations approved; the complete Onboarding UI/UX is locked; no onboarding screen is to be reopened. | IN FORCE — recorded |
 
 ---
 

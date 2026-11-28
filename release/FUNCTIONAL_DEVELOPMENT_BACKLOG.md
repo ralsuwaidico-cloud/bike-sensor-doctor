@@ -1,6 +1,6 @@
 # Cyclift — functional development backlog
 
-**Version:** 0.3 · 28 Nov 2026, 20:45 (Dubai) · Level 2 · Status: Current.
+**Version:** 0.4 · 29 Nov 2026, 01:30 (Dubai) · Level 2 · Status: Current.
 Created by the owner's decision of 28 Nov 2026, 11:47 (`decisions/2026-11-28_uiux-first-workflow-and-strength-performance-approval.md`): UI/UX approval and functional development are tracked apart. UI/UX status lives in `docs/design/CYCLIFT_UIUX_APPROVAL_TRACKER.md`.
 
 **Nothing in this backlog is approved for implementation, and nothing in it is finalised.** A method listed as a "candidate" is a proposal kept for the functionality phase. No item here may be presented in the app as working until it has been built, validated and verified.
@@ -42,7 +42,7 @@ Full text: `docs/design/CYCLIFT_APPROVED_SCREENS.md`.
 | Item | State |
 |---|---|
 | Planning and recording for additional sports | Not built |
-| Activity catalogue additions proposed in Review Package 2 (indoor and on-water rowing; kettlebell, resistance bands, powerlifting, Olympic weightlifting, functional training; Pilates, Reformer & Lagree; yoga) | Proposed at UI level, awaiting the owner. None exists in the catalogue; none can be planned or recorded. Adding them needs identifiers and a compatibility check for older builds |
+| Activity catalogue additions approved as UI on 29 Nov 2026 (indoor and on-water rowing; kettlebell, resistance bands, powerlifting, Olympic weightlifting, functional training; Pilates, Reformer & Lagree; yoga) | Not in the catalogue yet; none can be planned or recorded. Adding them needs identifiers and a compatibility check for older builds. Shorter capability line and the Equipment explanation line also not built |
 | Multisport recording for Training Mix | Not built |
 | Training-load method | Not defined |
 | WHOOP and Garmin integrations | Not built; shown as "Coming soon" |
@@ -70,6 +70,30 @@ Full text: `docs/design/CYCLIFT_APPROVED_SCREENS.md`.
 | Building Sleep & Wellness; pointing Home's Sleep row at it | Not built |
 | Retiring the older Recovery page | Only when BOTH Recovery Dashboard refinements and Sleep & Wellness are implemented (owner, 28 Nov 19:59). "Train as planned" is not carried forward; training recommendations belong to the Coach |
 | Re-capture of the Recovery "no readings" state on the corrected build | Outstanding verification |
+
+## 3b. Coach — deferred with the UI/UX approval of 29 Nov 2026
+
+| Item | State |
+|---|---|
+| Policy engine; automatic small steps with Undo; decision log | Shadow mode only; automatic progression disabled |
+| Protective-action allowlist and its rules | Not approved |
+| Hybrid and FTP suggestions moved onto the Review change template | Not built; they still open their older sheets |
+| Remaining timeline states (new athlete, applied, saving / saved / not confirmed, evidence inside the card, protective, fueling) | Drawn, not built |
+| Conversational AI: model, provider, on-device or cloud, privacy and legal review | Not authorised; no model exists |
+| Offline and unavailable behaviour | Not built |
+| Fueling: triggers, frequency, wording, sports-dietitian review | Not started |
+| Clinical rules, progression algorithms, retention and storage | Not defined or not approved (design review decision register M-01 to M-17) |
+
+## 3c. Plan — recorded with Review Package 7 (29 Nov 2026)
+
+| Item | State |
+|---|---|
+| Origin of a session stored and shown (weekly schedule, added this week, approved Coach change, athlete's own session) | Partly stored; not shown consistently |
+| Sessions for disciplines Cyclift cannot write (running, swimming, rowing, Pilates and others) as the athlete's own planned sessions | Not built; the planner holds cycling and strength only |
+| Missed-session choices, linked replacement, move with checks, edit scope, Plan history with Undo | Partly existing in older screens; not built on the new design |
+| Replacing the older "Your week" editor with the approved Build Your Week component | Not built |
+| Compact "•••" menu replacing the temporary More page | Not built |
+| Named sessions in the Recurring Plan | Data: the plan stores generic names |
 
 ## 4. Release blockers and verification — unchanged
 

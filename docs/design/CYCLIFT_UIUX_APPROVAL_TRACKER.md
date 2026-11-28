@@ -1,6 +1,6 @@
 # Cyclift — UI/UX approval tracker and application screen inventory
 
-Updated: 28 Nov 2026, 23:45 (Dubai) · Audit requested by the owner 28 Nov 2026, 11:49 · Level 2 (tracker)
+Updated: 29 Nov 2026, 01:30 (Dubai) · Audit requested by the owner 28 Nov 2026, 11:49 · Level 2 (tracker)
 
 ## How to read this
 
@@ -14,13 +14,13 @@ Updated: 28 Nov 2026, 23:45 (Dubai) · Audit requested by the owner 28 Nov 2026,
 
 | Area | Approved | Identified | Complete | Approved and locked | Approved with minor refinements | Direction approved | Awaiting approval | Under review | Designed but not reviewed | Not designed |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Home and its associated screens | 20 | 32 | 62% | 19 | 1 | 0 | 2 | 1 | 6 | 3 |
-| Onboarding | 10 | 10 | 100% | 7 | 3 | 0 | 0 | 0 | 0 | 0 |
+| Home and its associated screens | 23 | 33 | 70% | 22 | 1 | 0 | 0 | 1 | 6 | 3 |
+| Onboarding | 10 | 10 | 100% | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Plan | 0 | 8 | 0% | 0 | 0 | 5 | 0 | 0 | 3 | 0 |
 | Progress | 2 | 12 | 17% | 1 | 1 | 0 | 0 | 0 | 10 | 0 |
 | Training Hub | 8 | 8 | 100% | 7 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Profile and settings | 0 | 10 | 0% | 0 | 0 | 8 | 0 | 0 | 2 | 0 |
-| Overall application UI/UX (inventoried screens) | 40 | 80 | 50% | 34 | 6 | 13 | 2 | 1 | 21 | 3 |
+| Overall application UI/UX (inventoried screens) | 43 | 81 | 53% | 40 | 3 | 13 | 0 | 1 | 21 | 3 |
 
 Two judgements behind these figures:
 
@@ -45,12 +45,12 @@ Approved screen with no changes: skip. Approved screen with implementation diffe
 | # | Package | State |
 |---|---|---|
 | 1 | Recovery Dashboard (APP-04) and Sleep & Wellness (APP-06) | **COMPLETE — both approved and locked 28 Nov 2026, 19:59.** `docs/design/proposals/review-package-1-recovery-sleep/` |
-| 2 | Onboarding closure | **Reduced to the outstanding differences only (owner, 28 Nov 23:00):** four Athletic Roster differences, the extended catalogue, the Equipment wording. Build Your Week locked. One board: `docs/design/assets/S03_S05_outstanding_differences.png` — awaiting the decision. |
-| 3 | Coach | **Existing work recovered and sorted 28 Nov** (`decisions/2026-11-28_review-procedure-correction-and-reconciliation.md`). Review change is approved; timeline and Ask need one final visual decision; a short list is genuinely unfinished. |
+| 2 | Onboarding closure | **COMPLETE — the whole Onboarding UI/UX is locked (owner, 29 Nov 2026, 00:20).** |
+| 3 | Coach | **COMPLETE — Timeline and Ask approved; Review change reused for every proposal type; remaining component states drawn (owner, 29 Nov 2026, 00:20).** `docs/design/proposals/review-package-3-coach/` |
 | 4 | Metric detail pages: Resting HR, HRV, FTP, the rest; one reusable template | Not started |
 | 5 | Workout and session details: ride record, workout log, planned-session view | Not started |
 | 6 | Remaining Home items: Trends interactions, Weekly overview, conditional states, Train emblem | Not started |
-| 7 | Plan | Not started |
+| 7 | Plan | **Presented 29 Nov 2026 — awaiting the decision.** `docs/design/proposals/review-package-7-plan/` |
 | 8 | Progress (purpose and duplication first) | Not started |
 | 9 | Training Hub (v1.4 baseline against current screens) | Not started |
 | 10 | Profile and settings | Not started |
@@ -82,9 +82,10 @@ Screens found since the audit: the Sleep & Wellness daily journal (Morning, Even
 | HOME-I | Sleep row on Home | Home | Part of APP-01 | Approved and locked | Yes | Working UI in Cyclift Lab. It currently opens the older Recovery page | None on Home. |
 | APP-06 | Sleep & Wellness — dashboard, journal, All measures, urgent-care component | Home › Sleep row | Refined mockups of 25 Nov with five added views and twelve minor refinements; owner 28 Nov 19:59 | Approved and locked | Yes | Design mockup only | None. |
 | HOME-J | Coach card on Home | Home | Part of APP-01 (the one approved change) | Approved and locked | Yes | Working UI in Cyclift Lab (check 55) | None. |
-| COA-01 | Coach page — timeline | Home › Coach card | Sheet G1 (15 Nov), named by the owner as the Coach reference 17 and 18 Nov; no separate approval recorded | Awaiting approval | No | Working UI built to G1 (Lab 46; check 62) | A final visual decision on the existing design. Entry types not yet built are functional items. |
-| COA-02 | Coach page — Ask | Coach page | Sheet G2 with the owner’s 16 Nov 20:37 decision (interactive chat; rules-based answers; “AI not connected” stated) | Awaiting approval | No | Working UI (Lab 46) | A final visual decision on the existing design. |
-| COA-03 | Coach — Review change and decision outcomes (Approve, Decline, Not now, Undo) | Coach page; Plan | Layout approved by the owner 19 Nov 20:06 (“no further redesign”); Not now rule 19 Nov 01:11 | Approved and locked | Yes | Working UI (check 21) | None. |
+| COA-01 | Coach — Timeline (one reusable timeline-card system) | Home › Coach card | Owner 29 Nov 00:20, on sheets G1 / G2 and the built page | Approved and locked | Yes | Working UI (Lab 46; check 62) | None. |
+| COA-02 | Coach — Ask (conversation, sources, offline and unavailable states) | Coach page | Owner 29 Nov 00:20; designed for the intended AI conversation | Approved and locked | Yes | Working UI, rules-based (Lab 46) | None. |
+| COA-03 | Coach — Review change and decision outcomes, reused for every proposal type | Coach page; Plan; Home | Layout approved 19 Nov 20:06; reuse for strength, endurance, hybrid, FTP, substitutions, schedule and volume changes, owner 29 Nov 00:20 | Approved and locked | Yes | Working UI for strength proposals (check 21); Hybrid and FTP still use older sheets | None. |
+| COA-04 | Coach — remaining component states (new athlete, applied, saving / saved / not confirmed, Hybrid, FTP, evidence, offline, protective, fueling) | Coach page | Authorised 29 Nov 00:20; reference COACH_approved_component_states | Approved and locked | Yes | Design mockups; not built | None. |
 | HOME-K | Trends section on Home (Activity and Recovery tabs) | Home | Part of APP-01 (appearance) | Approved and locked | Yes | Working UI in Cyclift Lab | None for the appearance. |
 | HOME-L | Trends interactions — tab change, point inspection, information sheet | Home › Trends | None | Designed but not reviewed | No | Working UI (existing) | Not yet captured or reviewed state by state. |
 | HOME-M | Key metrics tiles on Home | Home | Part of APP-01; content chosen in APP-08 | Approved and locked | Yes | Working UI in Cyclift Lab | None. |
@@ -103,11 +104,11 @@ Screens found since the audit: the Sleep & Wellness daily journal (Morning, Even
 |---|---|---|---|---|---|---|---|
 | ONB-01 | Welcome | First launch | Owner 20 Nov 16:59; locked 17:01 | Approved and locked | Yes | Working UI in Cyclift Lab | None. |
 | ONB-02 | About You — personal information (name, date of birth, weight, height, units) | Onboarding 1 of 7 | Commit 9dd5a862; owner 20 Nov 22:00 | Approved and locked | Yes | Working UI in Cyclift Lab | None. |
-| ONB-03 | Athletic Roster — sports and activities | Onboarding 2 of 7 | Sheets Z2 / Z3, approved visual baseline 20 Nov 23:04 | Approved with minor refinements | Baseline approved | Working UI in Cyclift Lab (check 89) | Four differences from the sheets await a decision — nothing else. |
-| ONB-03a | Activity library sheet (“Browse all activities”) | Athletic Roster | Sheet Z3, approved visual baseline 20 Nov 23:04 | Approved with minor refinements | Baseline approved | Working UI in Cyclift Lab (check 89) | Grouping difference and the extended catalogue await a decision. |
+| ONB-03 | Athletic Roster — sports and activities | Onboarding 2 of 7 | Z2 / Z3 baseline 20 Nov; four differences accepted, owner 29 Nov 00:20 | Approved and locked | Yes | Working UI in Cyclift Lab (check 89) | None. |
+| ONB-03a | Activity Library, grouped by sport, expanded catalogue | Athletic Roster | Owner 29 Nov 00:20; catalogue reference S03_ap_catalogue_reference | Approved and locked | Yes | Working UI in Cyclift Lab (check 89); the 12 added activities are not built | None. |
 | ONB-04 | Goals — goals, main goal, experience level, training-mix summary | Onboarding 3 of 7 | Commit ac046799; owner 21 Nov 20:50 | Approved and locked | Yes | Working UI in Cyclift Lab | None. |
 | ONB-05 | Build Your Week — availability, sessions, training preferences | Onboarding 4 of 7 | Owner 22 Nov 13:34 (check 39) | Approved and locked | Yes | Working UI in Cyclift Lab (check 89) | None. No design difference found. |
-| ONB-05a | Equipment sheet | Build Your Week | Presentation approved 22 Nov 14:36 (check 41) | Approved with minor refinements | Presentation approved | Working UI in Cyclift Lab (check 89) | Only the refined wording awaits a decision. |
+| ONB-05a | Equipment sheet | Build Your Week | Presentation 22 Nov 14:36; refined wording approved 29 Nov 00:20 | Approved and locked | Yes | Working UI in Cyclift Lab (check 89); explanation line not yet moved above the list | None. |
 | ONB-06 | Connect Your Devices — Apple Health, Apple Watch, sensors | Onboarding 5 of 7 | Commit a66577ee; owner 22 Nov 17:19 | Approved and locked | Yes | Working UI in Cyclift Lab | None. |
 | ONB-07 | Athlete Evolution — declared experience and stage | Onboarding 6 of 7 | Commit 2402aefa; owner 22 Nov 19:47 | Approved and locked | Yes | Working UI in Cyclift Lab | None. (Stage names are provisional labels; assessment is not activated — backlog.) |
 | ONB-08 | Athletic Blueprint — plan preview, approval, completion and hand-over to Home | Onboarding 7 of 7 | Commit d2ebe9f8; owner 23 Nov 00:12 | Approved and locked | Yes | Working UI in Cyclift Lab | None. |
@@ -244,7 +245,7 @@ The approved onboarding is Welcome plus seven pages (design phase closed by the 
 
 - [ ] One consolidated reference of every approved board, built from the design register.
 
-**Awaiting the owner: the outstanding onboarding differences; then the Coach visual decision.**
+**Awaiting the owner: Plan (Package 7).**
 
 ## References to approved boards and versions
 
