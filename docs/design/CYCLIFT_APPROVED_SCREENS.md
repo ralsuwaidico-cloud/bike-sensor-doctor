@@ -1,6 +1,6 @@
 # Cyclift — Approved Screens Report
 
-Last updated: 28 Nov 2026, 20:45 (Dubai) · Screens recorded: 18
+Last updated: 28 Nov 2026, 20:50 (Dubai) · Screens recorded: 18
 
 This is the cumulative record of every UI/UX decision the owner has approved. The latest explicitly approved decision for a screen is the source of truth. Older designs, provisional sketches, newer unapproved implementations and screenshots that merely passed a check never replace it. An earlier decision is never altered: a revision is added to the screen's history and the earlier one is kept as superseded.
 
@@ -341,6 +341,7 @@ Decided by the owner; requirements, not implemented features. Each is taken up w
 
 ### Remaining work or limitations
 
+- REVIEW PACKAGE 2 (28 Nov 2026) — RECOMMENDED, awaiting the owner: approve the current screen (check 89) as final and accept the four deviations; extend the catalogue by twelve activities in two new groups (Rowing; Pilates & studio) plus additions to Strength and Mobility & recovery — drawn as a mockup, not built; shorten the capability line in 'Also training'. The page scrolls with five or more activities.
 - Owner's visual verdict on the implementation.
 - DECIDED 21 Nov 2026 (00:46 / 00:49) and implemented at 9834cb7f: an athlete whose roster has nothing Cyclift can plan (for example a runner) now continues and finishes onboarding without a plan (see Screen 4). The earlier 'cannot continue' behaviour and its check are SUPERSEDED. Capability wording now reads 'In your roster · plans coming soon'. Roster check last passed in focused check 32 (run 44819311147, commit 75335114).
 - Deviations from the sheets, for the owner to accept or reject: the library groups by sport (sheet Z3 groups by capability); the empty page offers one activity per sport (sheet Z2 lists cycling and gym only); page 7's "Interests" label now reads "In your roster · not planned yet"; the "Recovery interests" row of sheet Z2 is not built (recovery activities are ordinary selections).
@@ -351,6 +352,10 @@ Decided by the owner; requirements, not implemented features. Each is taken up w
 
 ### Images
 
+- `assets/S03_S05_p2_6_design_history.png` — REVIEW PACKAGE 2 — earlier design sheets as drawn: Y2, Z1, Y4 and the Screen 5 comparison board of 21 Nov.
+- `assets/S03_p2_1_roster_empty.png` — REVIEW PACKAGE 2 (28 Nov 2026) — FOR THE OWNER'S DECISION. Athletic Roster, nothing selected: sheet Z2, Build 6, Build 7, first multisport build, current (check 89).
+- `assets/S03_p2_2_roster_selected.png` — REVIEW PACKAGE 2 — Athletic Roster with activities selected: sheet Z2, Build 7, multisport build, current (check 89).
+- `assets/S03_p2_3_library.png` — REVIEW PACKAGE 2 — Activity Library: sheet Z3, Builds 6 and 7, first multisport build, current (check 89), and a PROPOSED DESIGN MOCKUP of the extended catalogue (12 activities added; not implemented, not approved).
 - `assets/S03_roster_Z2_two_sports.png` — APPROVED VISUAL BASELINE. Sheet Z2, two main sports with the balance control (actual sheet image; activities shown are illustrative).
 - `assets/S03_roster_Z2_empty.png` — APPROVED VISUAL BASELINE. Sheet Z2, nothing selected yet.
 - `assets/S03_roster_Z3_library.png` — APPROVED VISUAL BASELINE. Sheet Z3, the activity library.
@@ -365,6 +370,7 @@ Decided by the owner; requirements, not implemented features. Each is taken up w
 |---|---|---|
 | 15 Nov 2026 | Onboarding v3.4 Athletic Roster selected as the page 2 design baseline (sheets Z1–Z6). | IN FORCE (visual) |
 | 20 Nov 2026, 23:04 | Z2 / Z3 approved as the Screen 3 visual baseline. Product requirement changed: multi-sport, extensible athletic roster; identity from selected activities; selection, recording and planning kept as separate concepts; no fake support. | IN FORCE |
+| 28 Nov 2026, 20:12 | Review Package 2 (Onboarding closure) presented for the owner's decision: every recovered version, the approved reference, the current simulator screens of focused check 89 (run 46163083106, commit 178967e7, three checks passed), recommendations. No design or code changed. | PRESENTED — awaiting the owner's decision |
 
 ---
 
@@ -536,6 +542,7 @@ Decided by the owner; requirements, not implemented features. Each is taken up w
 
 ### Remaining work or limitations
 
+- REVIEW PACKAGE 2 (28 Nov 2026) — RECOMMENDED, awaiting the owner: lock the current screen (check 89); approve the refined Equipment wording; move the line that explains the bookmark mark ('Saved to your profile. Not used to choose exercises yet.') above the list, where it is visible without scrolling. The 'which screenshot' question is settled by the 22 Nov 13:34 approval, which names run39_s5.png.
 - Owner's visual verdict on the screenshots (sent 21 Nov).
 - OUTSTANDING — larger text sizes, the other five themes, VoiceOver, the redesigned main app, the full Lab regression and a physical iPhone. The seven-page journey, the mixed-roster check and the large-text check were not re-run on 48466cec.
 - For the owner's confirmation: 'Leg press' is offered as 'Weight machines (leg press and others)' — the planner has one name for all machines; default ticks (Gym: its eight listed items; Home: the existing five-item home kit; Bodyweight and Custom: none); Gym no longer assumes a trap bar or pull-up bar; before an environment is chosen none is selected and Continue is not blocked; the cycling, running, swimming and mobility items are a provisional initial list; items the planner does not use are stored and labelled as not used to choose training yet.
@@ -545,6 +552,8 @@ Decided by the owner; requirements, not implemented features. Each is taken up w
 
 ### Images
 
+- `assets/S05_p2_4_week.png` — REVIEW PACKAGE 2 (28 Nov 2026) — FOR THE OWNER'S DECISION. Build Your Week: check 37 (superseded), check 39 (approved), current (check 89).
+- `assets/S05_p2_5_equipment.png` — REVIEW PACKAGE 2 — Equipment row and sheet: approved presentation (check 41), refined wording (check 42), current (check 89).
 - `assets/S05_final_conditions_sim_48466cec.png` — AS IMPLEMENTED AFTER THE FINAL CONDITIONS — record of the verified state (the approved screenshots follow). iPhone 15 Pro simulator, Obsidian, commit 48466cec (check 42). Left: Equipment row. Middle: Bodyweight checklist with the refined wording. Right: expanded two-session editor with summary, Equipment and Continue on one screen.
 - `assets/S05_equipment_sim_e5f4819a.png` — APPROVED DESIGN (Equipment presentation, 22 Nov 2026 14:36) — as implemented; the sheet's wording is then refined per the final conditions. iPhone 15 Pro simulator, Obsidian, commit e5f4819a (check 41). Left: Screen 5 with Gym | Home | Bodyweight | Custom and the compact Edit control. Right: the Bodyweight checklist with dumbbells and resistance bands ticked.
 - `assets/S05_week_refined_sim_8dbbd54a.png` — APPROVED 22 Nov 2026 13:34 FOR THE CALENDAR, DAY EDITOR AND WEEKLY SUMMARY (the Equipment row shown, with 'Not sure', is NOT approved and is being revised). iPhone 15 Pro simulator, Obsidian, commit 8dbbd54a (check 39). Left: multisport week, editor closed. Right: a two-session day with the editor expanded, equipment visible.
@@ -561,6 +570,7 @@ Decided by the owner; requirements, not implemented features. Each is taken up w
 | 22 Nov 2026, 01:03 | Not approved as sent. Refinement: icon-only calendar tiles; Rest easy to find in the editor; unconfirmed edits distinguished; strict one-screen fit including the expanded two-session editor with equipment visible. Screens 1–4 untouched; Screen 6 waits. | IN FORCE |
 | 22 Nov 2026, 13:34 | APPROVED: the calendar, day editor and weekly summary layout of run39_s5.png, commit 8dbbd54a. Equipment section to be revised before complete visual approval: Gym | Home | Bodyweight | Custom, per-environment editable checklists in a bottom sheet, extensible multisport catalogue, truthful planner integration. | IN FORCE |
 | 22 Nov 2026, 14:36 | APPROVED: the Equipment presentation of run41_s5_equipment.png, commit e5f4819a — four environments, compact row and Edit action, separate checklist sheet, individual items, independent selections per environment, effect on eligible exercises where the planner supports it, no checklist permanently expanded on the page. With six final conditions (see Mandatory functionality). | IN FORCE |
+| 28 Nov 2026, 20:12 | Review Package 2 (Onboarding closure) presented for the owner's decision: every recovered version, the approved reference, the current simulator screens of focused check 89 (run 46163083106, commit 178967e7, three checks passed), recommendations. No design or code changed. | PRESENTED — awaiting the owner's decision |
 
 ---
 

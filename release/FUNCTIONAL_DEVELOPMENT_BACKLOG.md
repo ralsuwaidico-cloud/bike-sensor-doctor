@@ -42,6 +42,7 @@ Full text: `docs/design/CYCLIFT_APPROVED_SCREENS.md`.
 | Item | State |
 |---|---|
 | Planning and recording for additional sports | Not built |
+| Activity catalogue additions proposed in Review Package 2 (indoor and on-water rowing; kettlebell, resistance bands, powerlifting, Olympic weightlifting, functional training; Pilates, Reformer & Lagree; yoga) | Proposed at UI level, awaiting the owner. None exists in the catalogue; none can be planned or recorded. Adding them needs identifiers and a compatibility check for older builds |
 | Multisport recording for Training Mix | Not built |
 | Training-load method | Not defined |
 | WHOOP and Garmin integrations | Not built; shown as "Coming soon" |
