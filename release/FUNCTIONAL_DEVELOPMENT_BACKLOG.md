@@ -1,6 +1,6 @@
 # Cyclift — functional development backlog
 
-**Version:** 0.4 · 29 Nov 2026, 01:30 (Dubai) · Level 2 · Status: Current.
+**Version:** 0.5 · 29 Nov 2026, 15:30 (Dubai) · Level 2 · Status: Current.
 Created by the owner's decision of 28 Nov 2026, 11:47 (`decisions/2026-11-28_uiux-first-workflow-and-strength-performance-approval.md`): UI/UX approval and functional development are tracked apart. UI/UX status lives in `docs/design/CYCLIFT_UIUX_APPROVAL_TRACKER.md`.
 
 **Nothing in this backlog is approved for implementation, and nothing in it is finalised.** A method listed as a "candidate" is a proposal kept for the functionality phase. No item here may be presented in the app as working until it has been built, validated and verified.
@@ -84,16 +84,26 @@ Full text: `docs/design/CYCLIFT_APPROVED_SCREENS.md`.
 | Fueling: triggers, frequency, wording, sports-dietitian review | Not started |
 | Clinical rules, progression algorithms, retention and storage | Not defined or not approved (design review decision register M-01 to M-17) |
 
-## 3c. Plan — recorded with Review Package 7 (29 Nov 2026)
+## 3c. Plan — functional requirements of the Final Revision (29 Nov 2026)
 
-| Item | State |
-|---|---|
-| Origin of a session stored and shown (weekly schedule, added this week, approved Coach change, athlete's own session) | Partly stored; not shown consistently |
-| Sessions for disciplines Cyclift cannot write (running, swimming, rowing, Pilates and others) as the athlete's own planned sessions | Not built; the planner holds cycling and strength only |
-| Missed-session choices, linked replacement, move with checks, edit scope, Plan history with Undo | Partly existing in older screens; not built on the new design |
-| Replacing the older "Your week" editor with the approved Build Your Week component | Not built |
-| Compact "•••" menu replacing the temporary More page | Not built |
-| Named sessions in the Recurring Plan | Data: the plan stores generic names |
+None is approved for implementation; the Plan design is with the owner for one final visual review.
+
+| Area | Requirement | State today |
+|---|---|---|
+| Planner | Sessions for every roster activity; several sessions per day; optional start times and user-set order; dated exceptions kept apart from the recurring plan | Cycling and strength only; one generated week |
+| Counting | One rule for planned and completed sessions and durations, shared with Home and the performance pages; a missed session and its replacement counted once | Rules exist per screen; not unified |
+| Goals and programmes | Several goals with priorities; events and target dates; phases and milestones; ongoing plans; feasibility and trade-off calculation | Goal set-up and program preview exist; no events, phases or milestones |
+| Routines | One multisport library shared with Train; activity-specific templates; favourites and recents; assignment and change scope | Strength routines only |
+| Sessions | Stored source (recurring, added, Coach change, own session, rescheduled, replaced); states missed, skipped, rescheduled, replaced | Partly stored |
+| Workout editors | Per activity: strength, cycling, running, swimming, Pilates, Lagree, mobility | Strength and cycling only |
+| Moving and conflicts | Checks for time, overlap, equipment, calendar, preferences, concentration of hard sessions; drag-and-drop | Algorithms not defined |
+| Availability | Time windows; temporary exceptions with date ranges; weekly limits | Days, lengths and equipment only |
+| Personal calendar | Read-only connection, permissions, privacy and data handling | Does not exist |
+| Plan history | Before and after, Undo rules, shared references with Coach decisions | Partial |
+| Future weeks | Automatic carry-forward with phases and exceptions; Plan next week | Partial |
+| Coach | Recommendations for missed sessions and conflicts; no consequential schedule change without approval | Rules-based findings only |
+| Build differences | Older "Your week" editor; temporary More page; generic session names | Open |
+| Colour | An approved colour for mobility and recovery | Not decided |
 
 ## 4. Release blockers and verification — unchanged
 

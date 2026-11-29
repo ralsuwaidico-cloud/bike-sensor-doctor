@@ -1,6 +1,6 @@
 # Cyclift — UI/UX approval tracker and application screen inventory
 
-Updated: 29 Nov 2026, 01:30 (Dubai) · Audit requested by the owner 28 Nov 2026, 11:49 · Level 2 (tracker)
+Updated: 29 Nov 2026, 15:30 (Dubai) · Audit requested by the owner 28 Nov 2026, 11:49 · Level 2 (tracker)
 
 ## How to read this
 
@@ -50,7 +50,7 @@ Approved screen with no changes: skip. Approved screen with implementation diffe
 | 4 | Metric detail pages: Resting HR, HRV, FTP, the rest; one reusable template | Not started |
 | 5 | Workout and session details: ride record, workout log, planned-session view | Not started |
 | 6 | Remaining Home items: Trends interactions, Weekly overview, conditional states, Train emblem | Not started |
-| 7 | Plan | **Presented 29 Nov 2026 — awaiting the decision.** `docs/design/proposals/review-package-7-plan/` |
+| 7 | Plan | **Architecture approved 29 Nov 2026, 13:45. Final Revision delivered for ONE final visual review:** `docs/design/proposals/plan-final-revision/`. Then lock and proceed to Progress. |
 | 8 | Progress (purpose and duplication first) | Not started |
 | 9 | Training Hub (v1.4 baseline against current screens) | Not started |
 | 10 | Profile and settings | Not started |
@@ -245,7 +245,7 @@ The approved onboarding is Welcome plus seven pages (design phase closed by the 
 
 - [ ] One consolidated reference of every approved board, built from the design register.
 
-**Awaiting the owner: Plan (Package 7).**
+**Awaiting the owner: the final visual review of Plan.**
 
 ## References to approved boards and versions
 
